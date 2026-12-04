@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=120&text=&color=0:0f0c29,100:302b63&animation=fadeIn" width="100%"/>
 
-<img src="./스핔이_bounce.svg" width="440px"/>
+<img src="./스핔이_bounce.svg" width="440px" alt="MIN profile mascot"/>
 
 <br/>
 
@@ -13,30 +13,60 @@
 
 </div>
 
-## 👾 &nbsp;About Me
+# MIN | 주니어 소프트웨어 개발자
 
-```
-  Name     :  MIN
-  Role     :  AI Native
-  Style    :  Vibe Coding  🤖💬
-  Goal     :  Financial Independence + Great Products
-```
+AI 기능을 활용한 웹·백엔드 서비스를 기획하고 구현합니다. 개인 프로젝트의 기획부터 개발·테스트·배포까지 경험했으며, 팀 프로젝트에서는 담당 기능을 개발하고 통합하는 과정을 경험했습니다.
 
-## 🐍 &nbsp;Contribution Snake
+I build AI-enabled web and backend applications, taking ideas from planning through implementation, testing, and deployment.
 
-<div align="center">
+## 관심 분야
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alsgur9865-sketch/alsgur9865-sketch/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alsgur9865-sketch/alsgur9865-sketch/output/snake.svg" />
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/alsgur9865-sketch/alsgur9865-sketch/output/snake.svg" />
-</picture>
+- AI Agent 및 멀티 에이전트 애플리케이션
+- REST API와 백엔드 서비스 설계
+- RAG, MCP, 벡터 검색 및 지식 관리
+- 데이터 수집·분석과 자동화
+- 사용자 문제를 해결하는 제품 개발
 
-</div>
+## 기술 스택
 
----
+| 분야 | 사용 기술 및 도구 |
+|---|---|
+| Languages | Python, TypeScript, JavaScript, Dart |
+| Frontend | React, Next.js, Vite, Streamlit, Flutter |
+| Backend | FastAPI, Express, Node.js |
+| AI / Agent | Gemini, Claude, Google ADK, MCP, RAG |
+| Data | PostgreSQL, Supabase, Chroma, Firestore, Neon |
+| Cloud / Tools | Vercel, Google Cloud Run, Docker, GitHub |
 
-## 📫 &nbsp;Contact
+> 위 기술은 개인·팀 프로젝트와 학습 과정에서 사용한 항목입니다. 프로젝트별 실제 적용 기술은 각 저장소의 README를 참고해 주세요.
+
+## 대표 프로젝트
+
+### AI Agent · 데이터 기반 서비스
+
+| 프로젝트 | 개요 | 기술 | 링크 |
+|---|---|---|---|
+| **FormForge AI** | 운동 영상 자세 분석과 두 AI 코치의 토론·종합 피드백을 제공하는 멀티 에이전트 서비스 | Python, Google ADK, Gemini, MediaPipe, MCP, Firestore, Vertex AI | [Code](https://github.com/alsgur9865-sketch/formforge-ai) · [Demo](https://formforge-app-988838927510.us-central1.run.app) · [Video](https://www.youtube.com/watch?v=qO3w-3PMY-A) |
+| **Second Brain Engine** | MCP로 지식을 저장·검색하고 의미 기반 검색과 지식 그래프로 연결하는 개인 지식 엔진 | Python, FastAPI, MCP, Chroma, embeddings, RAG | [Code](https://github.com/alsgur9865-sketch/second-brain-engine) |
+| **HypeMeter** | 기업의 공개 주장을 웹 근거와 대조해 출처가 연결된 점수와 분석을 제공하는 AI 에이전트 | Next.js, TypeScript, Gemini, Bright Data, Neon PostgreSQL | [Code](https://github.com/alsgur9865-sketch/hypemeter) |
+| **Incident Response Bot** | LLM 장애 시 대체 모델·캐시·기본 응답으로 이어지는 복구 흐름을 제공하는 장애 대응 에이전트 | Python, FastAPI, Streamlit, SQLite, Discord | [Code](https://github.com/alsgur9865-sketch/incident-bot) |
+
+### 제품 개발 · 개발자 도구
+
+| 프로젝트 | 개요 | 기술 | 링크 |
+|---|---|---|---|
+| **BLACKBOX** | 투자 행동을 분석하고 개선 계획의 진행 상태를 관리하는 자기진단 서비스 | React, Vite, Express, Supabase, PostgreSQL, JWT | [Code](https://github.com/alsgur9865-sketch/blackbox) · [Demo](https://blackbox-mission7-final.vercel.app/) |
+| **claude-rx** | Claude Code 세션 로그를 점검해 규칙 위반 근거와 개선 조치를 제안하는 CLI 도구 | TypeScript, Node.js, Anthropic API, Vitest | [Code](https://github.com/alsgur9865-sketch/claude-rx) |
+| **WorkBridge** | 의뢰인과 프리랜서를 연결하는 팀 프로젝트. AI 가격 분석 API 요청 안정화 등 일부 기능 개발에 참여 | React, TypeScript, Express, Prisma, PostgreSQL | [Code](https://github.com/alsgur9865-sketch/workbridge-3-4-team) · [Demo](https://workbridge-3-4-team.vercel.app/) |
+| **Granty AI** | 정부 지원사업 사업계획서 작성 보조 및 심사 관점 진단 서비스 | Next.js, TypeScript, Supabase, Claude, OpenAI | [Demo](https://granty-ai.vercel.app/) · Source repository is private |
+
+## 개발 경험
+
+- **개인 프로젝트:** 아이디어 구체화, 기능 설계, 프론트엔드·백엔드 구현, 외부 API 및 데이터베이스 연동, 배포와 개선
+- **팀 프로젝트:** GitHub 기반 협업, 담당 기능 구현, API 연동 및 통합 과정 참여
+- **AI 활용 개발:** 생성형 AI와 코딩 도구를 활용한 구현·디버깅·문서화 및 검증
+
+## Contact
 
 <div align="center">
 
@@ -46,12 +76,20 @@
 
 </div>
 
----
+## Contributions
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0f0c29,100:302b63&section=footer&fontColor=00ffcc"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alsgur9865-sketch/alsgur9865-sketch/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alsgur9865-sketch/alsgur9865-sketch/output/snake.svg" />
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/alsgur9865-sketch/alsgur9865-sketch/output/snake.svg" />
+</picture>
 
-<sub>⚡ Built with Claude · Powered by Vibes </sub>
+</div>
 
+---
+
+<div align="center">
+<sub>Built with curiosity, iteration, and a focus on useful products.</sub>
 </div>
