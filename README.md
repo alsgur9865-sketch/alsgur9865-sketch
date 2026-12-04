@@ -42,23 +42,27 @@ I build AI-enabled web and backend applications, taking ideas from planning thro
 
 ## 대표 프로젝트
 
+## 데모 안내
+
+포트폴리오 링크는 시연 방식에 따라 구분했습니다. **Hosted demo**는 배포 주소, **Local demo / Local sample setup**은 직접 실행해야 하는 프로젝트, **CLI demo**는 터미널에서 사용하는 도구를 뜻합니다. 외부 API 키나 서비스 계정이 필요한 경우 각 저장소의 README에서 요구사항을 확인할 수 있습니다.
+
 ### AI Agent · 데이터 기반 서비스
 
 | 프로젝트 | 개요 | 기술 | 링크 |
 |---|---|---|---|
-| **FormForge AI** | 운동 영상 자세 분석과 두 AI 코치의 토론·종합 피드백을 제공하는 멀티 에이전트 서비스 | Python, Google ADK, Gemini, MediaPipe, MCP, Firestore, Vertex AI | [Code](https://github.com/alsgur9865-sketch/formforge-ai) · [Demo](https://formforge-app-988838927510.us-central1.run.app) · [Video](https://www.youtube.com/watch?v=qO3w-3PMY-A) |
-| **Second Brain Engine** | MCP로 지식을 저장·검색하고 의미 기반 검색과 지식 그래프로 연결하는 개인 지식 엔진 | Python, FastAPI, MCP, Chroma, embeddings, RAG | [Code](https://github.com/alsgur9865-sketch/second-brain-engine) |
-| **HypeMeter** | 기업의 공개 주장을 웹 근거와 대조해 출처가 연결된 점수와 분석을 제공하는 AI 에이전트 | Next.js, TypeScript, Gemini, Bright Data, Neon PostgreSQL | [Code](https://github.com/alsgur9865-sketch/hypemeter) |
-| **Incident Response Bot** | LLM 장애 시 대체 모델·캐시·기본 응답으로 이어지는 복구 흐름을 제공하는 장애 대응 에이전트 | Python, FastAPI, Streamlit, SQLite, Discord | [Code](https://github.com/alsgur9865-sketch/incident-bot) |
+| **FormForge AI** | 운동 영상 자세 분석과 두 AI 코치의 토론·종합 피드백을 제공하는 멀티 에이전트 서비스 | Python, Google ADK, Gemini, MediaPipe, MCP, Firestore | [Code](https://github.com/alsgur9865-sketch/formforge-ai) · [Hosted demo](https://formforge-app-988838927510.us-central1.run.app) · [Video](https://www.youtube.com/watch?v=qO3w-3PMY-A) |
+| **Second Brain Engine** | MCP 기반 지식 저장·의미 검색·지식 그래프 엔진. 샘플 노트 vault로 로컬 실행 가능 | Python, FastAPI, MCP, Chroma, embeddings, RAG | [Code](https://github.com/alsgur9865-sketch/second-brain-engine) · Local sample setup |
+| **HypeMeter** | 기업의 공개 주장을 웹 근거와 대조하는 AI 조사 도구. 기본은 mock evidence이며 실시간 수집은 API 키 필요 | Next.js, TypeScript, Gemini, Bright Data, Neon PostgreSQL | [Code](https://github.com/alsgur9865-sketch/hypemeter) · Local demo |
+| **Incident Response Bot** | LLM 장애 시 게이트웨이 대체 모델·캐시·기본 응답으로 이어지는 복구 흐름을 시연하는 로컬 장애 대응 에이전트 | Python, FastAPI, Streamlit, SQLite, Discord | [Code](https://github.com/alsgur9865-sketch/incident-bot) · Local demo (API key required) |
 
 ### 제품 개발 · 개발자 도구
 
 | 프로젝트 | 개요 | 기술 | 링크 |
 |---|---|---|---|
-| **BLACKBOX** | 투자 행동을 분석하고 개선 계획의 진행 상태를 관리하는 자기진단 서비스 | React, Vite, Express, Supabase, PostgreSQL, JWT | [Code](https://github.com/alsgur9865-sketch/blackbox) · [Demo](https://blackbox-mission7-final.vercel.app/) |
-| **claude-rx** | Claude Code 세션 로그를 점검해 규칙 위반 근거와 개선 조치를 제안하는 CLI 도구 | TypeScript, Node.js, Anthropic API, Vitest | [Code](https://github.com/alsgur9865-sketch/claude-rx) |
-| **WorkBridge** | 의뢰인과 프리랜서를 연결하는 팀 프로젝트. AI 가격 분석 API 요청 안정화 등 일부 기능 개발에 참여 | React, TypeScript, Express, Prisma, PostgreSQL | [Code](https://github.com/alsgur9865-sketch/workbridge-3-4-team) · [Demo](https://workbridge-3-4-team.vercel.app/) |
-| **Granty AI** | 정부 지원사업 사업계획서 작성 보조 및 심사 관점 진단 서비스 | Next.js, TypeScript, Supabase, Claude, OpenAI | [Demo](https://granty-ai.vercel.app/) · Source repository is private |
+| **BLACKBOX** | 투자 행동을 분석하고 개선 계획의 진행 상태를 관리하는 자기진단 서비스 | React, Vite, Express, Supabase, PostgreSQL, JWT | [Code](https://github.com/alsgur9865-sketch/blackbox) · [Hosted demo](https://blackbox-mission7-final.vercel.app/) |
+| **claude-rx** | Claude Code 세션 로그를 점검해 규칙 위반 근거와 개선 조치를 제안하는 CLI 도구. 기본 기계검사는 API 키 없이 실행 | TypeScript, Node.js, Anthropic API, Vitest | [Code](https://github.com/alsgur9865-sketch/claude-rx) · CLI demo |
+| **WorkBridge** | 의뢰인과 프리랜서를 연결하는 팀 프로젝트. AI 견적·알림·결제 관련 기능에 참여 | React, TypeScript, Express, Prisma, PostgreSQL | [Code](https://github.com/alsgur9865-sketch/workbridge-3-4-team) · [Hosted demo](https://workbridge-3-4-team.vercel.app/) |
+| **Granty AI** | 정부 지원사업 사업계획서 작성 보조 및 평가 관점 진단 서비스 | Next.js, TypeScript, Supabase, Claude, OpenAI | [Hosted demo](https://granty-ai.vercel.app/) · Source repository is private |
 
 ## 개발 경험
 
